@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Math Master - Game Edukatif Matematika</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="scene">
+    <div class="math-symbol symbol-plus">+</div>
+    <div class="math-symbol symbol-minus">−</div>
+    <div class="math-symbol symbol-multiply">×</div>
+    <div class="math-symbol symbol-divide">÷</div>
+  </div>
+
+  <main class="container">
+    <section id="login-screen" class="card active">
+      <div class="card-header">
+        <h1>Math Master</h1>
+        <p>Game Edukatif Matematika</p>
+      </div>
+      <form id="login-form" class="login-form">
+        <label for="player-name">Masukkan nama pemain</label>
+        <input id="player-name" type="text" maxlength="20" placeholder="Nama kamu" required />
+        <button type="submit" class="btn">Mulai Game</button>
+      </form>
+    </section>
+
+    <section id="game-screen" class="card">
+      <div class="card-header small">
+        <h1>Math Master</h1>
+        <p>Selamat datang, <span id="player-display"></span></p>
+      </div>
+      <div class="status-row">
+        <div class="status-box">
+          <span>Soal</span>
+          <strong id="question-count">0 / 10</strong>
+        </div>
+        <div class="status-box">
+          <span>Skor</span>
+          <strong id="score">0</strong>
+        </div>
+      </div>
+      <div class="question-card">
+        <p id="question-text">Apa hasilnya?</p>
+      </div>
+      <div class="answers-grid">
+        <button class="answer-btn" data-index="0"></button>
+        <button class="answer-btn" data-index="1"></button>
+        <button class="answer-btn" data-index="2"></button>
+        <button class="answer-btn" data-index="3"></button>
+      </div>
+      <div id="feedback" class="feedback"></div>
+    </section>
+
+    <section id="result-screen" class="card">
+      <div class="card-header">
+        <h1>Skor Akhir</h1>
+        <p id="final-player"></p>
+      </div>
+      <div class="final-score">
+        <span>Nilai Anda:</span>
+        <strong id="final-score">0</strong>
+      </div>
+      <p class="result-message" id="final-message"></p>
+      <button id="play-again" class="btn">Main Lagi</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
